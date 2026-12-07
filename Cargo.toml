@@ -7,31 +7,31 @@ edition = "2024"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-base64 = "0.22.1"
-indexmap = { version = "2.13.0", features = ["serde"] }
+base64 = "0.23.1"
+indexmap = { version = "2.14.2", features = ["serde"] }
 import_map = "0.25.0"
 path-slash = "0.2.1"
 pathdiff = "0.2.3"
-bytes-str = "0.2.7"
+bytes-str = "0.2.9"
 percent-encoding = "2.3.2"
-serde = { version = "1.0.228", features = ["derive"] }
+serde = { version = "1.0.229", features = ["derive"] }
 serde_bytes = "0.11.19"
-serde_json = { version = "1.0.149", features = ["preserve_order"] }
-thiserror = "2.0.18"
-url = { version = "2.5.8", features = ["serde"] }
+serde_json = { version = "1.0.157", features = ["preserve_order"] }
+thiserror = "2.0.21"
+url = { version = "2.5.9", features = ["serde"] }
 
 # swc
 # docs: https://swc.rs
 # crate: https://crates.io/search?q=swc_ecmascript
-swc_atoms = "9.0.0"
-swc_core = { version = "56.0.0", features = ["ecma_quote" ] }
-swc_common = { version = "18.0.1", features = ["sourcemap"] }
-swc_ecmascript = { version = "52.0.0", features = ["codegen", "parser", "utils", "visit", "quote"] }
-swc_ecma_transforms = { version = "46.0.0", features = ["proposal", "typescript", "react", "optimization"] }
+swc_atoms = "11.0.0"
+swc_core = { version = "86.0.1", features = ["ecma_quote"] }
+swc_common = { version = "28.0.0", features = ["sourcemap"] }
+swc_ecmascript = { version = "77.0.0", features = ["codegen", "parser", "utils", "visit", "quote"] }
+swc_ecma_transforms = { version = "66.0.2", features = ["proposal", "typescript", "react", "optimization"] }
 
 # wasm-bindgen
 # docs: https://rustwasm.github.io/docs/wasm-bindgen
-wasm-bindgen = { version = "0.2.108" }
+wasm-bindgen = { version = "0.2.130" }
 serde-wasm-bindgen = "0.6.5"
 
 [profile.release]
